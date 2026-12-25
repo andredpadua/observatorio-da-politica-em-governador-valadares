@@ -1,0 +1,15 @@
+{
+ "nome": "Observatório da Política em Governador Valadares",
+ "url": "https://andredpadua.github.io/observatorio-da-politica-em-governador-valadares/",
+ "de": "de Governador Valadares",
+ "dados": "CIDADE",
+ "materia": "https://sapl.governadorvaladares.mg.leg.br/materia/",
+ "veto": "do prefeito",
+ "retirar": true,
+ "ilustracao": "Ilustração de Governador Valadares",
+ "escuro": [
+  696,
+  912
+ ],
+ "largura": 1200
+}
