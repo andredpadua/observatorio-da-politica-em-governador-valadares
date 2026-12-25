@@ -150,7 +150,12 @@
     "texto": "Pedido de remanejamento de 30%",
     "url": "https://ofator.com.br/informacao/justica-derruba-liminar-que-obrigava-camara-de-valadares-a-convocar-reuniao-para-votar-orcamento-de-2027/"
    }
-  ]
+  ],
+  "situacao": {
+   "projeto": "Orçamento de 2027 (PL 87/2026)",
+   "texto": "Sem quórum em 18/12; em 22/12, o Tribunal de Justiça derrubou a ordem de marcar nova reunião",
+   "data": "2026-12-22"
+  }
  },
  {
   "endereco": "gg-do-povo-e-juca-amorim-tomam-posse",
@@ -246,5 +251,93 @@
     "url": "https://radiomundomelhor.com.br/prefeito-de-valadares-decreta-calamidade-financeira-e-anuncia-corte-de-gastos/"
    }
   ]
+ },
+ {
+  "endereco": "pedido-para-mexer-no-orcamento-cai-mais-de-r-200-milhoes",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Pedido para mexer no orçamento cai mais de R$ 200 milhões",
+   "resumo": "A Prefeitura mandou o novo texto em 23/12. O presidente da Câmara, Alê Ferraz (Novo), vai chamar os líderes para tentar um acordo e definir a reunião extraordinária.",
+   "angulo": "A Câmara diz que o texto não garante o dinheiro só para a folha. O prefeito sustenta que precisa da autorização para pagar os salários. Restam poucos dias úteis até o dia 30.",
+   "fonte": "Câmara de Governador Valadares",
+   "url": "https://www.governadorvaladares.mg.leg.br/noticia/prefeitura-recua-reduz-pedido-de-r-240-milhoes-para-menos-de-r-38-milhoes",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-25",
+  "situacao": {
+   "projeto": "Remanejamento no orçamento de 2026 (PL 97/2026)",
+   "texto": "Em 23/12, a Prefeitura mandou novo texto e reduziu o pedido de R$ 240 milhões para menos de R$ 38 milhões",
+   "data": "2026-12-23"
+  },
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-23",
+    "texto": "Pedido à Câmara encolhe",
+    "url": "https://www.governadorvaladares.mg.leg.br/noticia/prefeitura-recua-reduz-pedido-de-r-240-milhoes-para-menos-de-r-38-milhoes"
+   }
+  ],
+  "previa": "1-mwpkir"
+ },
+ {
+  "endereco": "tribunal-de-contas-limita-pagamento-a-escritorio-de-advocacia",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Tribunal de Contas limita pagamento a escritório de advocacia",
+   "resumo": "O contrato prevê até R$ 150,7 milhões em honorários para recuperar créditos. A Prefeitura não pode pagar por valores ainda não garantidos e tem cinco dias para entregar o processo. O pedido foi da vereadora Sandra Perpétuo (PT).",
+   "angulo": "O contrato continua valendo, e a decisão é provisória. O caso ainda vai ao relator e ao colegiado. A Prefeitura não respondeu à reportagem.",
+   "fonte": "O Olhar",
+   "url": "https://oolhar.com.br/tce-restringe-pagamentos-contrato-milionario-valadares/",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-23",
+    "texto": "Limite para pagar advogados",
+    "url": "https://oolhar.com.br/tce-restringe-pagamentos-contrato-milionario-valadares/"
+   }
+  ],
+  "previa": "1-1fdeb6l"
+ },
+ {
+  "endereco": "parlamento-jovem-reuniu-31-estudantes-em-2026",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Parlamento Jovem reuniu 31 estudantes em 2026",
+   "resumo": "Alunos de seis escolas participaram de 12 oficinas e três plenárias sobre inclusão. O tema de 2027 será direitos das mulheres e combate à misoginia.",
+   "angulo": "É uma porta de entrada para o jovem entender como uma lei é feita.",
+   "fonte": "Câmara de Governador Valadares",
+   "url": "https://www.governadorvaladares.mg.leg.br/noticia/escola-do-legislativo-encerra-2026-com-balanco-das-atividades-do-parlamento-jovem-de-minas",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [],
+  "previa": "1-1uquvkl"
+ },
+ {
+  "endereco": "tribunal-de-contas-poe-freio-em-contrato-de-ate-r-150-7-milhoes",
+  "publicada": "2026-12-23",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Tribunal de Contas põe freio em contrato de até R$ 150,7 milhões com advogados",
+   "resumo": "A contratação foi sem disputa, com 20% sobre o que voltar ao cofre. Em decisão provisória, o presidente do TCE, Durval Ângelo, proibiu pagar por créditos ainda não garantidos. O contrato não foi suspenso.",
+   "porque": "O valor é um teto e depende do resultado. Equivale a 72% de tudo o que a cidade publicou em compras de 5/11 a 25/12.",
+   "doc": "Contratação no PNCP",
+   "url": "https://pncp.gov.br/app/editais/20622890000180/2026/109",
+   "docs": [
+    {
+     "doc": "Decisão do TCE, em O Olhar",
+     "url": "https://oolhar.com.br/tce-restringe-pagamentos-contrato-milionario-valadares/"
+    }
+   ],
+   "data": "2026-12-23"
+  },
+  "fatos": [],
+  "previa": "1-1hzht0"
  }
 ]
