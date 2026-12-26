@@ -339,5 +339,99 @@
   },
   "fatos": [],
   "previa": "1-1hzht0"
+ },
+ {
+  "endereco": "ministerio-publico-federal-cobra-samarco-e-prefeituras-pela-agua",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Ministério Público Federal cobra Samarco e prefeituras pela água de 2015 e 2016",
+   "resumo": "O coagulante Tanfloc tem dose máxima de 10 mg por litro. Em Valadares, a média chegou a 58 mg em dezembro de 2015. A ação pede estudos de saúde, R$ 5,08 bilhões por dano coletivo e ao menos R$ 11,7 mil por morador atingido.",
+   "angulo": "A Justiça ainda não decidiu. A Samarco diz que não foi notificada e que o uso foi emergencial, acertado com autoridades. A Prefeitura e o SAAE também dizem não ter sido intimados.",
+   "fonte": "Diário do Rio Doce",
+   "url": "https://drd.com.br/mpf-cobra-indenizacao-de-r-5-bilhoes-por-uso-de-coagulante-acima-do-limite-na-agua-do-rio-doce/",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-1baa2h1"
+ },
+ {
+  "endereco": "justica-da-48-horas-para-a-agua-voltar-quando-faltar",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Justiça dá 48 horas para a água voltar quando faltar",
+   "resumo": "Se não religar a rede no prazo, a Águas de Valadares terá de mandar caminhão-pipa. A multa é de R$ 50 mil por dia. O pedido foi do município e do SAAE, e a decisão é provisória.",
+   "angulo": "Quem ficar sem água deve anotar o protocolo e o horário da reclamação. A empresa disse que ainda não tinha sido notificada e que o abastecimento havia sido normalizado.",
+   "fonte": "Rádio Mundo Melhor",
+   "url": "https://radiomundomelhor.com.br/justica-determina-prazo-de-48-horas-para-restabelecimento-de-agua-em-caso-de-suspensao-do-servico-em-governador-valadares/",
+   "data": "2026-12-18"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-14px1rn"
+ },
+ {
+  "endereco": "alerta-de-grande-perigo-por-calor-vai-ate-segunda",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta de grande perigo por calor vai até segunda",
+   "resumo": "A máxima prevista é de 35 °C neste sábado e 36 °C no domingo. O aviso do Inmet vale até as 18h do dia 28.",
+   "angulo": "São mais de cinco dias com 5 °C acima da média. Beber água e evitar o sol forte reduz o risco, sobretudo para idosos e crianças.",
+   "fonte": "Rádio Mundo Melhor",
+   "url": "https://radiomundomelhor.com.br/onda-de-calor-em-minas-gerais-coloca-valadares-e-mais-133-cidades-do-leste-em-alerta-vermelho/",
+   "data": "2026-12-24"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-28",
+    "texto": "Fim previsto do alerta de onda de calor, às 18h.",
+    "url": "https://radiomundomelhor.com.br/onda-de-calor-em-minas-gerais-coloca-valadares-e-mais-133-cidades-do-leste-em-alerta-vermelho/"
+   }
+  ],
+  "previa": "1-obdn5h"
+ },
+ {
+  "endereco": "sindicato-nega-greve-de-onibus-no-fim-de-ano",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Sindicato nega greve de ônibus no fim de ano",
+   "resumo": "O boato falava em parada de 22/12 a 3/1. O sindicato dos rodoviários disse que não convocou nenhuma. Nas férias escolares, 14 linhas da Mobi mudaram de horário.",
+   "angulo": "Os motoristas ainda cobram pagamento em dia e reajuste, em processo na Justiça do Trabalho. Os horários estão no aplicativo GVBus.",
+   "fonte": "Rádio Mundo Melhor",
+   "url": "https://radiomundomelhor.com.br/sindicato-descarta-paralisacao-de-onibus-em-governador-valadares/",
+   "data": "2026-12-22"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-1icagon"
+ },
+ {
+  "endereco": "blocos-tem-ate-12-de-janeiro-para-se-cadastrar-no-carnaval",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Blocos têm até 12 de janeiro para se cadastrar no Carnaval",
+   "resumo": "O cadastro é para blocos, grupos culturais e produtores, em formulário on-line da Secretaria de Cultura.",
+   "angulo": "A cidade está em calamidade financeira. Falta dizer quanto a Prefeitura pretende gastar na festa.",
+   "fonte": "Diário do Rio Doce",
+   "url": "https://drd.com.br/prefeitura-abre-cadastramento-para-o-carnaval-2027-em-valadares/",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-12",
+    "texto": "Fim do cadastro de blocos e grupos para o Carnaval.",
+    "url": "https://drd.com.br/prefeitura-abre-cadastramento-para-o-carnaval-2027-em-valadares/"
+   }
+  ],
+  "previa": "1-14z2fmw"
  }
 ]
