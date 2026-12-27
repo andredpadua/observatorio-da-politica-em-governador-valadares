@@ -385,14 +385,7 @@
    "data": "2026-12-24"
   },
   "edicao_de": "2026-12-26",
-  "fatos": [
-   {
-    "tipo": "agenda",
-    "data": "2026-12-28",
-    "texto": "Fim previsto do alerta de onda de calor, às 18h.",
-    "url": "https://radiomundomelhor.com.br/onda-de-calor-em-minas-gerais-coloca-valadares-e-mais-133-cidades-do-leste-em-alerta-vermelho/"
-   }
-  ],
+  "fatos": [],
   "previa": "1-obdn5h"
  },
  {
@@ -433,5 +426,60 @@
    }
   ],
   "previa": "1-14z2fmw"
+ },
+ {
+  "endereco": "calor-de-grande-perigo-vai-ate-as-23h59-de-terca",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Calor de grande perigo vai até as 23h59 de terça",
+   "resumo": "O Inmet renovou o aviso neste domingo (27). O calor fica cerca de 5 °C acima da média por mais de cinco dias.",
+   "angulo": "Beba água com frequência e evite o sol das 10h às 16h. Quem passar mal deve ligar para o SAMU, no 192.",
+   "fonte": "O Olhar",
+   "url": "https://oolhar.com.br/valadares-alerta-vermelho-onda-carlor/",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-29",
+    "texto": "Fim previsto do alerta de onda de calor, às 23h59.",
+    "url": "https://oolhar.com.br/valadares-alerta-vermelho-onda-carlor/"
+   }
+  ],
+  "previa": "1-1825l5j"
+ },
+ {
+  "endereco": "br-381-fica-sem-obras-na-pista-em-31-12-e-1-1",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "BR-381 fica sem obras na pista em 31/12 e 1º/1",
+   "resumo": "A concessionária Nova 381 espera cerca de 1 milhão de veículos entre 20/12 e 1º/1. A saída é mais cheia das 7h às 13h de 30 e 31/12. A volta, das 16h às 17h de 28/12, 1º e 2/1.",
+   "angulo": "Em 30/12, pode haver faixa fechada para obra até as 12h. Socorro e guincho: 0800 0 381 381, a qualquer hora.",
+   "fonte": "Diário do Rio Doce",
+   "url": "https://drd.com.br/nova-381-preve-circulacao-de-1-milhao-de-veiculos-na-br-381-durante-as-festas-de-fim-de-ano/",
+   "data": "2026-12-24"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-jaxxqj"
+ },
+ {
+  "endereco": "obras-na-br-116-mantem-desvios-dentro-da-cidade",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Obras na BR-116 mantêm desvios dentro da cidade",
+   "resumo": "Entre os km 414 e 415, na região do Vila Isa, os carros passam pelas vias marginais. Outro desvio, no km 416, estava previsto para dezembro.",
+   "angulo": "São três passagens por baixo da rodovia, da concessionária Ecovias Rio Minas. Os desvios não têm data para acabar: reserve mais tempo para cruzar a cidade.",
+   "fonte": "Rádio Mundo Melhor",
+   "url": "https://radiomundomelhor.com.br/obras-na-br-116-em-valadares-avancam-no-perimetro-urbano-confira-os-trechos-e-desvios/",
+   "data": "2026-12-10"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-1skrv0t"
  }
 ]
