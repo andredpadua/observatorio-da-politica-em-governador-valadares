@@ -481,5 +481,121 @@
   "edicao_de": "2026-12-27",
   "fatos": [],
   "previa": "1-1skrv0t"
+ },
+ {
+  "endereco": "produtor-rural-tem-ate-quarta-para-pedir-energia-solar",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Produtor rural tem até quarta para pedir energia solar",
+   "resumo": "O programa atende 38 cidades da calha do Rio Doce, com dinheiro do Novo Acordo de Mariana. Oferece sementes, adubo e cinco anos de assistência técnica, de graça. Para os insumos, a adesão vai até 30 de janeiro.",
+   "angulo": "É preciso levar identidade, comprovante de posse da terra, conta de luz e o Cadastro Ambiental Rural. A Emater atende no Parque de Exposições, portão 10.",
+   "fonte": "Diário do Rio Doce",
+   "url": "https://drd.com.br/produtores-rurais-podem-receber-insumos-e-energia-solar-para-recuperar-areas-atingidas-pela-lama-de-mariana/",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-30",
+    "texto": "Fim do prazo para produtores rurais pedirem energia solar na Emater.",
+    "url": "https://drd.com.br/produtores-rurais-podem-receber-insumos-e-energia-solar-para-recuperar-areas-atingidas-pela-lama-de-mariana/"
+   },
+   {
+    "tipo": "agenda",
+    "data": "2027-01-30",
+    "texto": "Fim da adesão de produtores rurais ao programa de recuperação da calha do Rio Doce.",
+    "url": "https://drd.com.br/produtores-rurais-podem-receber-insumos-e-energia-solar-para-recuperar-areas-atingidas-pela-lama-de-mariana/"
+   }
+  ],
+  "previa": "1-1rjp9mm"
+ },
+ {
+  "endereco": "prefeitura-pede-na-justica-o-fim-de-parte-do-contrato-da-agua",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Prefeitura pede na Justiça o fim de parte do contrato da água",
+   "resumo": "A ação contra a Águas de Valadares cita falta de água, esgoto vazando e buracos nas ruas. Pede também R$ 5 milhões de indenização. A empresa diz que presta o serviço regularmente e cumpre o contrato.",
+   "angulo": "O contrato é de 30 anos, e a empresa pagou R$ 385 milhões por ele. A Justiça ainda vai analisar o pedido de rescisão.",
+   "fonte": "Diário do Comércio",
+   "url": "https://diariodocomercio.com.br/economia/governador-valadares-aguas-valadares/",
+   "data": "2026-12-17"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-17",
+    "texto": "Ação contra a Águas de Valadares",
+    "url": "https://diariodocomercio.com.br/economia/governador-valadares-aguas-valadares/"
+   }
+  ],
+  "previa": "1-x7gsk4"
+ },
+ {
+  "endereco": "nova-ponte-sao-raimundo-recebe-todo-o-trafego-da-br-116",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Nova ponte São Raimundo recebe todo o tráfego da BR-116",
+   "resumo": "Ela tem 477 metros e foi aberta em 15/12, entre o Centro e o Vila Isa. A ponte antiga, dos anos 1940, está em recuperação. Depois, cada uma terá um sentido.",
+   "angulo": "O alívio completo só vem com a ponte antiga pronta, e essa data não foi divulgada. A duplicação do trecho está prevista para 2027.",
+   "fonte": "Garagem 360",
+   "url": "https://garagem360.com.br/nova-ponte-de-477-metros-na-br-116-recebe-todo-o-trafego-em-governador-valadares/",
+   "data": "2026-12-18"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-10k7s7k"
+ },
+ {
+  "endereco": "br-116-soma-102-mortes-em-minas-ate-setembro",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "BR-116 soma 102 mortes em Minas até setembro",
+   "resumo": "Foram 1.095 acidentes e 1.409 feridos no trecho mineiro. No terceiro trimestre, a média de mortes por mês cresceu 64,3% e chegou a 15,3.",
+   "angulo": "O dado é de toda a rodovia no estado, sem separar Valadares, onde há desvios por causa das obras.",
+   "fonte": "Estado de Minas",
+   "url": "https://www.em.com.br/gerais/2026/12/7560162-rodovias-como-a-inversao-da-curva-fez-disparar-a-violencia-em-minas.html",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-f7qqao"
+ },
+ {
+  "endereco": "500-familias-pre-aprovadas-precisam-comprovar-os-dados",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "500 famílias pré-aprovadas precisam comprovar os dados",
+   "resumo": "A lista do Minha Casa, Minha Vida, para os residenciais Castanheiras I e II, foi marcada para o Diário Oficial de 15/12. As famílias devem agendar a entrega de documentos no Departamento de Habitação, na Rua Dom Pedro II, 244.",
+   "angulo": "A pré-aprovação da Caixa não garante a casa. Quem não apresentar os papéis pode ficar de fora.",
+   "fonte": "Portal Valadares",
+   "url": "https://portalvaladares.com/noticia/lista-de-pre-aprovados-do-minha-casa-minha-vida-sera-divulgada-nesta-terca-aqa359",
+   "data": "2026-12-14"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-9fwthr"
+ },
+ {
+  "endereco": "ar-seco-segue-ate-terca-com-umidade-abaixo-de-30",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Ar seco segue até terça, com umidade abaixo de 30%",
+   "resumo": "O aviso amarelo do Inmet vale até as 18h de 29/12. O alerta vermelho de calor termina às 23h59 do mesmo dia.",
+   "angulo": "A Organização Mundial da Saúde considera ideal 60% de umidade. Beber água e evitar o sol das 10h às 17h reduz o risco.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/tempo/2026/12/27/umidade-cai-a-20-em-governador-valadares-com-alerta-amarelo-do-inmet-ar-seco-afeta-a-saude",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-1596h35"
  }
 ]
