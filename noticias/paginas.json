@@ -612,7 +612,8 @@
   },
   "edicao_de": "2026-12-29",
   "fatos": [],
-  "previa": "1-r9qiw2"
+  "previa": "1-r9qiw2",
+  "retirada": "auto"
  },
  {
   "endereco": "domingo-teve-38-2-c-a-maior-marca-de-dezembro",
@@ -675,5 +676,21 @@
    }
   ],
   "previa": "1-1gt3s7j"
+ },
+ {
+  "endereco": "br-381-abre-em-pare-e-siga-em-belo-oriente",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "BR-381 abre em pare e siga em Belo Oriente",
+   "resumo": "A pista ficou fechada cerca de 14 horas, depois que um caminhão-tanque pegou fogo na noite de segunda e o motorista morreu. A liberação começou na tarde desta terça (29), pelo sentido Governador Valadares.",
+   "angulo": "A liberação é parcial. Como desvio, a PRF orienta usar a MGC-458 e a BR-116, que tem pedágio, segundo o portal Plox. Antes de sair, consulte a PRF no 191.",
+   "fonte": "Estado de Minas",
+   "url": "https://www.em.com.br/gerais/2026/12/7560937-br-381-comeca-a-ser-liberada-14-horas-apos-acidente-seguido-de-explosao.html",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-1lhl6hn"
  }
 ]
