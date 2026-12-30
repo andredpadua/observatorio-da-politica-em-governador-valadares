@@ -792,5 +792,44 @@
   "edicao_de": "2026-12-30",
   "fatos": [],
   "previa": "1-1j0ac15"
+ },
+ {
+  "endereco": "camara-manda-r-5-88-milhoes-para-a-prefeitura",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Câmara manda R$ 5,88 milhões para a Prefeitura",
+   "resumo": "O depósito foi anunciado para hoje (30). São R$ 4,9 milhões de sobra do orçamento da Câmara, R$ 744,4 mil de Imposto de Renda e R$ 232,2 mil de inscrições do concurso.",
+   "angulo": "A Prefeitura decide como gastar. O presidente Alê Ferraz (Novo) cita o pagamento dos servidores entre as urgências e diz que adiou a reforma da nova sede da Câmara. Outros R$ 500 mil já tinham voltado em outubro.",
+   "fonte": "Câmara de Governador Valadares",
+   "url": "https://www.governadorvaladares.mg.leg.br/noticia/gestao-dos-recursos-publicos-camara-de-valadares-repassa-quase-r-6-milhoes-a-prefeitura",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-1n919cs"
+ },
+ {
+  "endereco": "cras-e-cadastro-unico-vao-abrir-das-7h-as-17h",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Cras e Cadastro Único vão abrir das 7h às 17h",
+   "resumo": "O novo horário vale de segunda a sexta, a partir de 4 de janeiro. Também muda no Creas, no Centro POP, no CAAI e no CAAD.",
+   "angulo": "O Cadastro Único fica na Avenida Brasil, 4000, no Centro.",
+   "fonte": "Rádio Mundo Melhor",
+   "url": "https://radiomundomelhor.com.br/unidades-da-assistencia-social-em-valadares-passarao-a-funcionar-das-7h-as-17h-em-janeiro/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-04",
+    "texto": "Cras, Creas e Cadastro Único passam a abrir das 7h às 17h.",
+    "url": "https://radiomundomelhor.com.br/unidades-da-assistencia-social-em-valadares-passarao-a-funcionar-das-7h-as-17h-em-janeiro/"
+   }
+  ],
+  "previa": "1-17m68n7"
  }
 ]
