@@ -692,5 +692,105 @@
   "edicao_de": "2026-12-29",
   "fatos": [],
   "previa": "1-1lhl6hn"
+ },
+ {
+  "endereco": "semaforo-sonoro-600-botoes-ate-r-2-47-milhoes",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Semáforo sonoro: 600 botões, até R$ 2,47 milhões",
+   "resumo": "A Prefeitura quer botões com som e placa em braile, instalados, para quem não enxerga atravessar com segurança. Cada um pode custar até R$ 4.116,67. As propostas vencem em 14/1.",
+   "angulo": "A compra cumpre um acordo com o Ministério Público, com prazo até 31/12/2026 e multa em caso de descumprimento, segundo o edital. Nessa data, a disputa ainda estará aberta.",
+   "fonte": "PNCP",
+   "url": "https://pncp.gov.br/app/editais/20622890000180/2026/144",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-30",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prazo do acordo dos semáforos sonoros acaba antes da licitação",
+   "resumo": "O edital cita um Termo de Ajustamento de Conduta com o Ministério Público de Minas, num inquérito civil. As ações do município para cumprir o acordo vão até 31/12/2026. O pregão recebe propostas até 14/1/2027.",
+   "porque": "O próprio edital avisa que não contratar pode levar a descumprimento e multa. A compra é por registro de preço: a Prefeitura não é obrigada a levar os 600 botões, e o pedido mínimo é de 10%.",
+   "doc": "Pregão 39/2026 no PNCP",
+   "url": "https://pncp.gov.br/app/editais/20622890000180/2026/144",
+   "docs": [],
+   "data": "2026-12-29"
+  },
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-31",
+    "texto": "Fim do prazo do acordo com o Ministério Público sobre semáforos sonoros, segundo o edital.",
+    "url": "https://pncp.gov.br/app/editais/20622890000180/2026/144"
+   },
+   {
+    "tipo": "agenda",
+    "data": "2027-01-14",
+    "texto": "Fim do prazo das propostas para os botões sonoros, às 9h.",
+    "url": "https://pncp.gov.br/app/editais/20622890000180/2026/144"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-29",
+    "texto": "Botões sonoros nos semáforos",
+    "url": "https://pncp.gov.br/app/editais/20622890000180/2026/144"
+   }
+  ],
+  "previa": "1-1ok4r71"
+ },
+ {
+  "endereco": "br-381-e-liberada-nos-dois-sentidos-em-belo-oriente",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "BR-381 é liberada nos dois sentidos em Belo Oriente",
+   "resumo": "A pista abriu por completo às 22h30 de terça (29), cerca de 22 horas depois do acidente com um caminhão-tanque no km 216. Um motorista morreu.",
+   "angulo": "A causa do acidente não foi divulgada. O trecho liga Valadares ao Vale do Aço e a BH, caminho de quem viaja no Ano-Novo.",
+   "fonte": "Plox",
+   "url": "https://plox.com.br/noticia/30/12/2026/br-381-liberada-cachoeira-escura-belo-oriente-acidente-explosao",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-14iaf9j"
+ },
+ {
+  "endereco": "alerta-vermelho-de-calor-vai-ate-sabado-2",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta vermelho de calor vai até sábado (2)",
+   "resumo": "O Instituto Nacional de Meteorologia ampliou o aviso de grande perigo até as 23h59 de 2 de janeiro. A temperatura fica 5 °C acima da média. O prazo anterior acabava hoje.",
+   "angulo": "Domingo já teve 38,2 °C, a maior marca de dezembro. Beber água antes da sede e evitar o sol das 10h às 17h reduz o risco.",
+   "fonte": "Metrópoles",
+   "url": "https://www.metropoles.com/brasil/onda-de-calor-inmet-amplia-alerta-vermelho-para-15-estados-e-df",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-02",
+    "texto": "Fim previsto do alerta de onda de calor, às 23h59.",
+    "url": "https://www.metropoles.com/brasil/onda-de-calor-inmet-amplia-alerta-vermelho-para-15-estados-e-df"
+   }
+  ],
+  "previa": "1-lb17df"
+ },
+ {
+  "endereco": "ar-seco-pede-cuidado-ate-as-21h-de-hoje",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Ar seco pede cuidado até as 21h de hoje",
+   "resumo": "A umidade pode ficar entre 20% e 30%, no alerta amarelo do Inmet. A orientação é evitar exercício ao ar livre das 10h às 17h.",
+   "angulo": "Queimar lixo com o tempo assim espalha fogo rápido. Incêndio se comunica pelo 193.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/tempo/2026/12/29/umidade-cai-a-20-em-governador-valadares-e-inmet-poe-alerta-amarelo-com-baixo-risco-de-incendio",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-1j0ac15"
  }
 ]
