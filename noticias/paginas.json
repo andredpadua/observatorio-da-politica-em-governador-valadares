@@ -831,5 +831,76 @@
    }
   ],
   "previa": "1-17m68n7"
+ },
+ {
+  "endereco": "nova-mesa-da-camara-assume-em-1-de-janeiro",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Nova Mesa da Câmara assume em 1º de janeiro",
+   "resumo": "Alê Ferraz continua presidente. Jackes Keller vira vice, Dandan Cesário e Geisa Luana ficam com as secretarias, e Igor Erick será o ouvidor. A chapa única teve os 21 votos em 19/11.",
+   "angulo": "É a Mesa que marca as votações, entre elas a do orçamento de 2027, parada por falta de quórum em 18/12.",
+   "fonte": "Diário do Rio Doce",
+   "url": "https://drd.com.br/vereadores-elegem-mesa-diretora-que-comandara-a-camara-de-valadares-no-bienio-2027-2028/",
+   "data": "2026-11-19"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-01",
+    "texto": "Nova Mesa da Câmara assume, com Alê Ferraz (Novo) na presidência.",
+    "url": "https://drd.com.br/vereadores-elegem-mesa-diretora-que-comandara-a-camara-de-valadares-no-bienio-2027-2028/"
+   }
+  ],
+  "previa": "1-jbbpu"
+ },
+ {
+  "endereco": "sexta-feira-1-tem-alerta-amarelo-de-temporal",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Sexta-feira (1º) tem alerta amarelo de temporal",
+   "resumo": "O Inmet prevê até 50 mm de chuva no dia, vento de 40 a 60 km/h e granizo, da meia-noite às 23h59. O alerta vermelho de calor segue até sábado (2).",
+   "angulo": "Não pare embaixo de árvore durante o vento. Na emergência, 193 (Bombeiros) ou 199 (Defesa Civil).",
+   "fonte": "Inmet",
+   "url": "https://avisos.inmet.gov.br/56942",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-1h55n5n"
+ },
+ {
+  "endereco": "operacao-prende-cinco-homens-contra-grupos-armados",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Operação prende cinco homens contra grupos armados",
+   "resumo": "As polícias Civil e Militar cumpriram 18 mandados de busca em Valadares, Mathias Lobato e Frei Inocêncio, em 30/12. Apreenderam uma pistola, 137 munições, drogas e R$ 25,1 mil.",
+   "angulo": "A investigação trata de disputas do tráfico e ataques a tiros em 2026. Os presos são suspeitos e ainda não foram julgados.",
+   "fonte": "Rádio Mundo Melhor",
+   "url": "https://radiomundomelhor.com.br/operacao-cessar-fogo-prende-cinco-suspeitos-e-apreende-armas-e-drogas-em-governador-valadares-e-regiao/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-oypmnd"
+ },
+ {
+  "endereco": "der-mg-abre-concurso-com-155-vagas",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "DER-MG abre concurso com 155 vagas",
+   "resumo": "As provas mais próximas são em Teófilo Otoni e Coronel Fabriciano, em 2 de maio. As inscrições vão de 1º a 30 de março. O vencimento básico de nível superior é de R$ 2.781,74.",
+   "angulo": "As taxas são de R$ 60 e R$ 90. O pedido de isenção só pode ser feito de 1º a 3 de março.",
+   "fonte": "Diário do Rio Doce",
+   "url": "https://drd.com.br/der-mg-publica-edital-de-concurso-publico-com-155-vagas-de-niveis-medio-e-superior/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-1hcyq8z"
  }
 ]
