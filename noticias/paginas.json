@@ -902,5 +902,28 @@
   "edicao_de": "2026-12-31",
   "fatos": [],
   "previa": "1-1hcyq8z"
+ },
+ {
+  "endereco": "os-dois-feriados-da-cidade-caem-no-fim-de-semana-em-2027",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Os dois feriados da cidade caem no fim de semana em 2027",
+   "resumo": "O aniversário de Valadares, em 30 de janeiro, será num sábado. O dia de Santo Antônio, em 13 de junho, será num domingo. A Sexta-feira da Paixão é em 26 de março.",
+   "angulo": "Dos nove feriados nacionais depois de 1º de janeiro, seis caem em dia útil. Carnaval, em 8 e 9 de fevereiro, é ponto facultativo, não feriado nacional.",
+   "fonte": "Rádio Mundo Melhor",
+   "url": "https://radiomundomelhor.com.br/confira-os-feriados-de-2027-em-governador-valadares/",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-30",
+    "texto": "Feriado do aniversário da cidade, num sábado.",
+    "url": "https://radiomundomelhor.com.br/confira-os-feriados-de-2027-em-governador-valadares/"
+   }
+  ],
+  "previa": "1-hohf2"
  }
 ]
