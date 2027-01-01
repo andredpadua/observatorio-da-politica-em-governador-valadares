@@ -12,9 +12,11 @@ const BOLSO = {
  ],
  "agenda": [
   {"data": "2027-01-04", "rotulo": "4 jan 2027", "evento": "Bancos começam a aceitar o pagamento do IPVA 2027.", "fonte": "SEF-MG", "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.15_IPVA_2027/"},
+  {"data": "2027-02-01", "rotulo": "1 fev 2027", "evento": "ICMS da gasolina sobe de R$ 1,57 para R$ 1,64 por litro. O desconto do imposto federal acaba na véspera, se não for prorrogado.", "fonte": "O Tempo", "url": "https://www.otempo.com.br/economia/2026/12/31/gasolina-perde-10-centavos-de-desconto-no-imposto-nesta-sexta-mas-a-alta-maior-pode-vir"},
   {"data": "2027-02-15", "rotulo": "15 fev 2027", "evento": "Começam os vencimentos do IPVA 2027, pelo final da placa, em cota única ou três parcelas.", "fonte": "SEF-MG", "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.15_IPVA_2027/"}
  ],
  "noticias": [
+  {"tag": "Combustível", "titulo": "Gasolina perde parte do desconto de imposto federal", "resumo": "O desconto caiu de R$ 0,89 para R$ 0,79 por litro em 1º de janeiro e vale até o dia 31. O etanol segue sem PIS e Cofins no período.", "angulo": "Se os postos repassarem tudo, o litro da gasolina comum sobe perto de 7 centavos.", "fonte": "O Tempo", "url": "https://www.otempo.com.br/economia/2026/12/31/gasolina-perde-10-centavos-de-desconto-no-imposto-nesta-sexta-mas-a-alta-maior-pode-vir", "data": "2026-12-31"},
   {"tag": "Tarifas", "titulo": "Tarifa social da água chega a mais 2.520 famílias em 2027", "resumo": "O desconto é de 50% nas contas de água e esgoto. Vale para quem está no CadÚnico, com renda de até meio salário mínimo por pessoa e um único imóvel, só residencial.", "angulo": "A inclusão é automática para quem já aparece no sistema da empresa. Os outros precisam estar com o CadÚnico em dia e a conta no próprio nome.", "fonte": "Diário do Rio Doce", "url": "https://drd.com.br/aguas-de-valadares-anuncia-ampliacao-da-tarifa-social-para-2-520-novas-familias/", "data": "2026-11-23"}
  ]
 };
