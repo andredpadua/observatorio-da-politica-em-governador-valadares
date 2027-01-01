@@ -925,5 +925,44 @@
    }
   ],
   "previa": "1-hohf2"
+ },
+ {
+  "endereco": "santa-rita-12-caminhoes-de-lixo-saem-da-rua-da-divisa",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Santa Rita: 12 caminhões de lixo saem da rua da Divisa",
+   "resumo": "A limpeza foi na quarta (30), na região da Baixa do Quiabo. O prefeito Coronel Sandro anunciou um vigilante por tempo determinado. Cinco pessoas foram identificadas, e os casos vão para o Ministério Público.",
+   "angulo": "É a sétima limpeza do mesmo ponto em cerca de cinco meses. Falta dizer quanto já custou e até quando o vigia fica.",
+   "fonte": "Diário do Rio Doce",
+   "url": "https://drd.com.br/prefeitura-intensifica-combate-ao-descarte-irregular-de-lixo-no-bairro-santa-rita/",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-31",
+    "texto": "Lixo no Santa Rita",
+    "url": "https://drd.com.br/prefeitura-intensifica-combate-ao-descarte-irregular-de-lixo-no-bairro-santa-rita/"
+   }
+  ],
+  "previa": "1-1suc7h7"
+ },
+ {
+  "endereco": "alerta-vermelho-de-calor-acaba-neste-sabado-2",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta vermelho de calor acaba neste sábado (2)",
+   "resumo": "O aviso do Inmet vale até as 23h59. A previsão é de chuva isolada hoje e amanhã, com máxima de 33 °C no sábado. O alerta amarelo de temporal termina hoje à noite.",
+   "angulo": "Até lá, água com frequência e sombra para crianças e idosos. Com raio, saia do rio e de área aberta.",
+   "fonte": "Inmet",
+   "url": "https://avisos.inmet.gov.br/56946",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-5txnp2"
  }
 ]
