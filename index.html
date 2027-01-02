@@ -801,6 +801,10 @@ if (!window.naoContar && location.hostname === "andredpadua.github.io") {
    ===================================================================== */
 const SITE = SITE_CIDADE;
 const EDICOES = [
+ {data: "2027-01-02", manchete: "Concurso do Estado com 307 vagas terá prova em Governador Valadares em maio", resumo: "A inscrição abre em 1º de março. O alerta de onda de calor termina neste sábado, mas janeiro deve ficar mais quente que o normal no leste de Minas.", itens: [
+  {"tag": "Serviços e obras", "titulo": "Concurso estadual com 307 vagas terá prova na cidade", "resumo": "As vagas são para seis órgãos do estado, a maioria da área ambiental: 86 de nível médio e 221 de superior. O salário básico vai de R$ 1.602,84 a R$ 4.551,10. A inscrição abre em 1º de março e custa R$ 60 ou R$ 90.", "angulo": "A prova é em 16 de maio, às 13h30. Quem quer isenção da taxa só pode pedir de 1º a 3 de março.", "fonte": "PCI Concursos", "url": "https://www.pciconcursos.com.br/noticias/semad-arsae-artemig-feam-ief-e-igam-mg-abrem-concurso-unificado-com-307-vagas", "data": "2026-12-31"},
+  {"tag": "Serviços e obras", "titulo": "Alerta de calor acaba hoje, mas janeiro deve ser quente", "resumo": "A previsão do Inmet para o mês é de temperatura de 0,6 °C a 1,5 °C acima da média em grande parte do Sudeste. O leste de Minas está entre as áreas com maior diferença. A chuva deve passar da média em quase todo o estado.", "angulo": "Calor e chuva juntos favorecem o mosquito da dengue. Vale esvaziar a água parada no quintal.", "fonte": "BHAZ", "url": "https://bhaz.com.br/noticias/minas-gerais/sai-o-calor-extremo-entra-o-alerta-de-tempestades-janeiro-deve-ter-chuva-acima-da-media-em-minas/", "data": "2027-01-02"}
+ ]},
  {data: "2027-01-01", manchete: "Prefeitura de Valadares recolhe lixo do mesmo ponto pela sétima vez em cinco meses", resumo: "Foram 12 caminhões na rua da Divisa, no Santa Rita. O prefeito anunciou vigia no local. A chuva isolada pode continuar neste sábado (2).", itens: [
   {"tag": "Prefeitura", "titulo": "Santa Rita: 12 caminhões de lixo saem da rua da Divisa", "resumo": "A limpeza foi na quarta (30), na região da Baixa do Quiabo. O prefeito Coronel Sandro anunciou um vigilante por tempo determinado. Cinco pessoas foram identificadas, e os casos vão para o Ministério Público.", "angulo": "É a sétima limpeza do mesmo ponto em cerca de cinco meses. Falta dizer quanto já custou e até quando o vigia fica.", "fonte": "Diário do Rio Doce", "url": "https://drd.com.br/prefeitura-intensifica-combate-ao-descarte-irregular-de-lixo-no-bairro-santa-rita/", "data": "2026-12-31"},
   {"tag": "Serviços e obras", "titulo": "Alerta vermelho de calor acaba neste sábado (2)", "resumo": "O aviso do Inmet vale até as 23h59. A previsão é de chuva isolada hoje e amanhã, com máxima de 33 °C no sábado. O alerta amarelo de temporal termina hoje à noite.", "angulo": "Até lá, água com frequência e sombra para crianças e idosos. Com raio, saia do rio e de área aberta.", "fonte": "Inmet", "url": "https://avisos.inmet.gov.br/56946", "data": "2027-01-01"}
@@ -911,13 +915,14 @@ const CIDADE = {
   {"data": "2027-01-13", "rotulo": "13 jan 2027", "evento": "Fim do prazo para agências se credenciarem para a compra de passagens de ônibus.", "fonte": "PNCP", "url": "https://pncp.gov.br/app/editais/20622890000180/2026/148"},
   {"data": "2027-01-14", "rotulo": "14 jan 2027", "evento": "Fim do prazo das propostas para os botões sonoros, às 9h.", "fonte": "PNCP", "url": "https://pncp.gov.br/app/editais/20622890000180/2026/144"},
   {"data": "2027-01-30", "rotulo": "30 jan 2027", "evento": "Fim da adesão de produtores rurais ao programa de recuperação da calha do Rio Doce.", "fonte": "Diário do Rio Doce", "url": "https://drd.com.br/produtores-rurais-podem-receber-insumos-e-energia-solar-para-recuperar-areas-atingidas-pela-lama-de-mariana/"},
-  {"data": "2027-01-30", "rotulo": "30 jan 2027", "evento": "Feriado do aniversário da cidade, num sábado.", "fonte": "Rádio Mundo Melhor", "url": "https://radiomundomelhor.com.br/confira-os-feriados-de-2027-em-governador-valadares/"}
+  {"data": "2027-01-30", "rotulo": "30 jan 2027", "evento": "Feriado do aniversário da cidade, num sábado.", "fonte": "Rádio Mundo Melhor", "url": "https://radiomundomelhor.com.br/confira-os-feriados-de-2027-em-governador-valadares/"},
+  {"data": "2027-03-01", "rotulo": "1 mar 2027", "evento": "Abre a inscrição no concurso estadual de 307 vagas, com pedido de isenção da taxa até o dia 3.", "fonte": "PCI Concursos", "url": "https://www.pciconcursos.com.br/noticias/semad-arsae-artemig-feam-ief-e-igam-mg-abrem-concurso-unificado-com-307-vagas"}
  ]
 };
 
 const VOTACOES = [];
 
-const COMPRAS_PERIODO = {de: "2026-11-12", ate: "2027-01-01"};
+const COMPRAS_PERIODO = {de: "2026-11-13", ate: "2027-01-02"};
 const COMPRAS_TOTAL = {"valor": 49044242, "n": 17, "semValor": 0, "diretas": 6, "valorDiretas": 1594155, "areas": {"Administração": 23141528, "Saúde": 19754747, "Trânsito e transporte": 3037067, "Assistência social": 3029386, "Educação": 81514}, "nota": ""};
 const COMPRAS = [
   {"oque": "Marmitas, lanches e refrigerantes", "area": "Administração", "mod": "Pregão eletrônico", "valor": 21810896, "data": "2026-12-17", "url": "https://pncp.gov.br/app/editais/20622890000180/2026/147", "obs": "Registro de preço. Propostas até 6/1/2027."},
