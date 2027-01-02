@@ -964,5 +964,44 @@
   "edicao_de": "2027-01-01",
   "fatos": [],
   "previa": "1-5txnp2"
+ },
+ {
+  "endereco": "concurso-estadual-com-307-vagas-tera-prova-na-cidade",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Concurso estadual com 307 vagas terá prova na cidade",
+   "resumo": "As vagas são para seis órgãos do estado, a maioria da área ambiental: 86 de nível médio e 221 de superior. O salário básico vai de R$ 1.602,84 a R$ 4.551,10. A inscrição abre em 1º de março e custa R$ 60 ou R$ 90.",
+   "angulo": "A prova é em 16 de maio, às 13h30. Quem quer isenção da taxa só pode pedir de 1º a 3 de março.",
+   "fonte": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/semad-arsae-artemig-feam-ief-e-igam-mg-abrem-concurso-unificado-com-307-vagas",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-03-01",
+    "texto": "Abre a inscrição no concurso estadual de 307 vagas, com pedido de isenção da taxa até o dia 3.",
+    "url": "https://www.pciconcursos.com.br/noticias/semad-arsae-artemig-feam-ief-e-igam-mg-abrem-concurso-unificado-com-307-vagas"
+   }
+  ],
+  "previa": "1-19blkqw"
+ },
+ {
+  "endereco": "alerta-de-calor-acaba-hoje-mas-janeiro-deve-ser-quente",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta de calor acaba hoje, mas janeiro deve ser quente",
+   "resumo": "A previsão do Inmet para o mês é de temperatura de 0,6 °C a 1,5 °C acima da média em grande parte do Sudeste. O leste de Minas está entre as áreas com maior diferença. A chuva deve passar da média em quase todo o estado.",
+   "angulo": "Calor e chuva juntos favorecem o mosquito da dengue. Vale esvaziar a água parada no quintal.",
+   "fonte": "BHAZ",
+   "url": "https://bhaz.com.br/noticias/minas-gerais/sai-o-calor-extremo-entra-o-alerta-de-tempestades-janeiro-deve-ter-chuva-acima-da-media-em-minas/",
+   "data": "2027-01-02"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [],
+  "previa": "1-1y4qdjx"
  }
 ]
